@@ -1,5 +1,3 @@
-# DRAFT
-
 ## Overview
 
 To assist the uptake of Iris within controlled/operational environments, we will provide regular long term support (LTS) releases.
