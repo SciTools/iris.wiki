@@ -1,6 +1,6 @@
 ## Overview
 
-To assist the uptake of Iris within controlled/operational environments, we will provide regular long term support (LTS) releases.
+To assist the uptake of Iris within controlled/operational environments, we will provide regular long-term support (LTS) releases.
 - Every 12 months we will create a new LTS release, and each LTS release will be supported for 15 months, resulting in a 3 month overlap of successive LTS releases.
 - These LTS releases will continue to receive bug fixes as necessary throughout their life times. After their expiry date no further fixes will be applied.
 - The dates of the LTS releases will be published at least a year in advance.
