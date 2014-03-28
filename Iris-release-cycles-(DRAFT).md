@@ -10,7 +10,7 @@ In visual terms, a typical set of releases might look like:
 
 ![Iris release cycle](images/release-cycle.png)
 
-## Schedule
+## Schedule (Draft!)
 
 The scheduled LTS releases are:
 
