@@ -1,5 +1,3 @@
-# Iris "2"
-
 A place to plan significant changes to the Iris API...
 
 ## Current problems
@@ -9,4 +7,4 @@ A place to plan significant changes to the Iris API...
 * Staggered grids. Iris lacks a representation and understanding of staggered grids.
 
 ### Problems/deficiences
-* Curvilinear grids. Constraints and Cube.intersection() do not work with multi-dimensional coordinates.
+* Curvilinear grids. [Constraints](http://nbviewer.ipython.org/gist/ocefpaf/1e0589c9c977f6ae639b) and Cube.intersection() do not work with multi-dimensional coordinates.
