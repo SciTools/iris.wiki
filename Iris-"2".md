@@ -1,0 +1,12 @@
+# Iris "2"
+
+A place to plan significant changes to the Iris API...
+
+## Current problems
+
+* Datasets. Iris lacks a well-defined dataset concept. [CF-]netCDF and FieldsFiles contain per-file information that spans multiple phenomena. This has resulted in heuristics to map between per-phenomenon and per-file metadata. (E.g. the "title" attribute in a CF-netCDF file.)
+* "Naked" grids. Iris lacks an independent grid concept. It can be approximated using a Cube with a lazy payload, but has been shown not to be intuitive.
+* Staggered grids. Iris lacks a representation and understanding of staggered grids.
+
+### Problems/deficiences
+* Curvilinear grids. Constraints and Cube.intersection() do not work with multi-dimensional coordinates.
