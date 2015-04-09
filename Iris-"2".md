@@ -7,7 +7,7 @@ A place to plan significant changes to the Iris API...
 * Staggered grids. Iris lacks a representation and understanding of staggered grids.
 * Aggregators. 
   * Bleed-thru of kwargs from the API through to the aggregator. Aim for regrid scheme approach?
-  * Unify collapsing and aggregating and rolling window type operations.
+  * Unification of collapsing, aggregating and rolling window type operations.
 * Aux factories.
   * Not possible to change the units of the derived coordinate directly. Require to change the units of the dependencies and the factory units. Not nice.
 
