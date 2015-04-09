@@ -6,7 +6,7 @@ A place to plan significant changes to the Iris API...
 * "Naked" grids. Iris lacks an independent grid concept. It can be approximated using a Cube with a lazy payload, but has been shown not to be intuitive.
 * Staggered grids. Iris lacks a representation and understanding of staggered grids.
 * Aggregators. 
-  * Bleed-thru of kwargs from the API through to the aggregator. Aim for scheme approach?
+  * Bleed-thru of kwargs from the API through to the aggregator. Aim for regrid scheme approach?
   * Unify collapsing and aggregating and rolling window type operations.
 * Aux factories.
   * Not possible to change the units of the derived coordinate directly. Require to change the units of the dependencies and the factory units. Not nice.
