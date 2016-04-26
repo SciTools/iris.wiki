@@ -54,6 +54,12 @@ cube.sel(realization=3, model_level_number=[1, 5], latitude=40:60)  # xarray
 * Boolean array indexing
 * Lambdas?
 * What to do about constrained loading?
+* Relationship to [iris.cube.Cube.intersection](http://scitools.org.uk/iris/docs/v1.9.2/iris/iris/cube.html#iris.cube.Cube.intersection)?
+* Relationship to interpolation (especially nearest-neighbour)?
+ * e.g. What to do about values that don't exist?
+  * pandas throws a KeyError
+  * xarray supports (several) nearest-neighbour schemes via [`data.sel()`](http://xarray.pydata.org/en/stable/indexing.html#nearest-neighbor-lookups)
+  * Apparently [holoviews](http://holoviews.org/) does nearest-neighbour interpolation.
 
 ## References
 1. Iris
