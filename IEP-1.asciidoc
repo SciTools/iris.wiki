@@ -9,6 +9,7 @@ cube.extract(iris.Constraint(realization=3,
                              latitude=lambda cell: 40 <= cell <= 60))
 ```
 On the plus side, this works irrespective of the dimension order of the data, but the drawbacks with this form of indexing include:
+
 * It uses a completely different syntax to position-based indexing, e.g. `cube[4, 0:6]`.
 * It uses a completely different syntax to pandas and xarray value-based indexing, e.g. `df[4, 0:6]`.
 * It is long-winded.
