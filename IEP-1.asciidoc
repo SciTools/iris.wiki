@@ -52,13 +52,13 @@ h|Position
 h|Name
 |
  ```python
- cube.iloc(time=0, height=[0, 1])
+ cube.iloc(height=2)
  ```
 
 |
  ```python
- cube.loc[dict(realization=3, latitude=40:60)]
- cube.loc(realization=3, latitude=40:60)
+ cube.loc[dict(height=1.5)]
+ cube.loc(height=1.5)
  ```
 |===
 
@@ -85,14 +85,14 @@ h|Position
 h|Name
 |
  ```python
- cube[dict(time=0, height=[0, 1])]
- cube.isel(time=0, height=[0, 1])
+ cube[dict(height=2)]
+ cube.isel(height=2)
  ```
 
 |
  ```python
- cube.loc[dict(realization=3, latitude=40:60)]
- cube.sel(realization=3, latitude=40:60)
+ cube.loc[dict(height=1.5)]
+ cube.sel(height=1.5)
  ```
 |===
 
