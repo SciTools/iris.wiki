@@ -42,16 +42,19 @@ h|Position
 |
  ```python
  # No change
- cube[21, :, 8:11]
+ cube[:, 2]
+ cube.iloc[:, 2]
  ```
 |
  ```python
- cube.loc[3, [1, 5], 40:60]
+ cube.loc[:, 1.5]
  ```
 
 h|Name
 |
  ```python
+ cube[dict(height=2)]
+ cube.iloc[dict(height=2)]
  cube.iloc(height=2)
  ```
 
@@ -75,11 +78,11 @@ h|Position
 |
  ```python
  # No change
- cube[21, :, 8:11]
+ cube[:, 2]
  ```
 |
  ```python
- cube.loc[3, [1, 5], 40:60]
+ cube.loc[:, 1.5]
  ```
 
 h|Name
