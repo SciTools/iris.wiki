@@ -1,4 +1,6 @@
-# IEP 1 - Enhanced indexing
+= IEP 1 - Enhanced indexing
+
+WARNING: This content has been superseded by https://github.com/SciTools/iris/pull/1988[#1988]
 
 ## Background
 
