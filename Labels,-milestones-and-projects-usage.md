@@ -1,5 +1,30 @@
-> This page is in draft form. The iris-dev mailinglist will be used to ratify it.
+> This page is in draft form. The iris-dev mailinglist will eventually be used to ratify it.
 
 ## Projects
 
 GitHub's projects feature will be used to manage the 
+
+## Milestones
+
+It is only possible to assign one milestone to a GitHub issue/PR. We aim to classify _every_ issue/PR with a realistic milestone. In order to avoid a never ending stream of work targeting the next release (and we therefore can never reach the next release), we default to targeting the release _after_ the next. To make this concrete (and avoid the "perpetually tomorrow" issue) we will use the actual version numbers, rather than "next release" and "next next release".
+
+Once a release has been made the associated milestone will be closed down, and any remaining issues/PRs moved into the next release.
+
+Milestones will not be used for features themselves - that is the role of projects and labels.
+
+## Labels
+
+Taking inspiration from https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/ we will strive for consistent labelling of issues/PRs
+
+### Generic labels
+
+A set of managed "generic" labels will be used to describe common types of issues/PRs:
+
+* ``Experience-needed: low`` | ``Experience-needed: high`` - likely level of **Iris** experience needed to complete
+* ````
+
+### Ephemeral labels
+
+Ephemeral labels are useful to group issues/PRs. In addition, they may be used for classifying from which project an issue/PRs emanates.
+
+All ephemeral labels will be prefixed with ```"feature: "``` (i.e. Feature) and should be closed when the feature is complete. All project labels should be closed when the project is closed.
