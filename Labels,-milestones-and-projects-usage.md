@@ -1,10 +1,10 @@
 > This page is in draft form. The iris-dev mailinglist will eventually be used to ratify it.
 
-## Projects
+# Projects
 
 GitHub's projects feature will be used to manage the 
 
-## Milestones
+# Milestones
 
 It is only possible to assign one milestone to a GitHub issue/PR. We aim to classify _every_ issue/PR with a realistic milestone. In order to avoid a never ending stream of work targeting the next release (and we therefore can never reach the next release), we default to targeting the release _after_ the next. To make this concrete (and avoid the "perpetually tomorrow" issue) we will use the actual version numbers, rather than "next release" and "next next release".
 
@@ -12,7 +12,7 @@ Once a release has been made the associated milestone will be closed down, and a
 
 Milestones will not be used for features themselves - that is the role of projects and labels.
 
-## Labels
+# Labels
 
 Taking inspiration from https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/ we will strive for consistent labelling of issues/PRs
 
@@ -21,10 +21,11 @@ Taking inspiration from https://robinpowered.com/blog/best-practice-system-for-o
 A set of managed "generic" labels will be used to describe common types of issues/PRs:
 
 * ``Experience-needed: low`` | ``Experience-needed: high`` - likely level of **Iris** experience needed to complete
-* ````
+* ``Status: needs review`` | ``Status: Blocked`` | ``Status: Needs info`` | ``Status: Out of scope``
+* ``Type: bug`` | ``Type: feature`` | ``Type: question``
 
 ### Ephemeral labels
 
 Ephemeral labels are useful to group issues/PRs. In addition, they may be used for classifying from which project an issue/PRs emanates.
 
-All ephemeral labels will be prefixed with ```"feature: "``` (i.e. Feature) and should be closed when the feature is complete. All project labels should be closed when the project is closed.
+All ephemeral labels will be prefixed with ``feature: <name of feature>`` and MUST be closed when the feature is complete. All project labels should be closed when the project is closed.
