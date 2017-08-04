@@ -25,7 +25,7 @@ A set of managed "generic" labels will be used to describe common types of issue
 
 * ``Experience-needed: low`` | ``Experience-needed: high`` - likely level of **Iris** experience needed to complete
 * ``Status: Needs review`` | ``Status: Blocked`` | ``Status: Needs info`` | ``Status: Out of scope`` | ``Status: Needs labelling``
-* ``Type: bug`` | ``Type: feature`` | ``Type: question``
+* ``Type: bug`` | ``Type: feature`` | ``Type: question`` | ``Type: documentation``
 
 ### Ephemeral labels
 
