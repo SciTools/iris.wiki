@@ -31,4 +31,4 @@ A set of managed "generic" labels will be used to describe common types of issue
 
 Ephemeral labels are useful to group issues/PRs. In addition, they may be used for classifying from which project an issue/PRs emanates.
 
-All ephemeral labels will be prefixed with ``feature: <name of feature>`` and MUST be closed when the feature is complete. Feature labels may be long-lived (though not indefinite programmes of work) and span multiple projects.
+All ephemeral labels will be prefixed with ``Feature: <name of feature>`` and MUST be closed when the feature is complete. Feature labels may be long-lived (though not indefinite programmes of work) and span multiple projects.
