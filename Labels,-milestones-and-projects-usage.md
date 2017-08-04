@@ -24,7 +24,7 @@ Taking inspiration from https://robinpowered.com/blog/best-practice-system-for-o
 A set of managed "generic" labels will be used to describe common types of issues/PRs:
 
 * ``Experience-needed: low`` | ``Experience-needed: high`` - likely level of **Iris** experience needed to complete
-* ``Status: needs review`` | ``Status: Blocked`` | ``Status: Needs info`` | ``Status: Out of scope`` | ``Status: Needs labelling``
+* ``Status: Needs review`` | ``Status: Blocked`` | ``Status: Needs info`` | ``Status: Out of scope`` | ``Status: Needs labelling``
 * ``Type: bug`` | ``Type: feature`` | ``Type: question``
 
 ### Ephemeral labels
