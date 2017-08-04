@@ -3,6 +3,8 @@
 # Projects
 
 GitHub's projects feature will be used to manage iterations/sprints carried out by groups of Iris developers.
+Projects are for short-lived iterations (up to a maximum of around 4 weeks), not for ongoing feature classifications (instead, labels should be used classifying features).
+
 
 # Milestones
 
@@ -11,6 +13,7 @@ It is only possible to assign one milestone to a GitHub issue/PR. We aim to clas
 Once a release has been made the associated milestone will be closed down, and any remaining issues/PRs moved into the next release.
 
 Milestones will not be used for features themselves - that is the role of projects and labels.
+
 
 # Labels
 
@@ -28,4 +31,4 @@ A set of managed "generic" labels will be used to describe common types of issue
 
 Ephemeral labels are useful to group issues/PRs. In addition, they may be used for classifying from which project an issue/PRs emanates.
 
-All ephemeral labels will be prefixed with ``feature: <name of feature>`` and MUST be closed when the feature is complete. All project labels should be closed when the project is closed.
+All ephemeral labels will be prefixed with ``feature: <name of feature>`` and MUST be closed when the feature is complete. Feature labels may be long-lived (though not indefinite programmes of work) and span multiple projects.
