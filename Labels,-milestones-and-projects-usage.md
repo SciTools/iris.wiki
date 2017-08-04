@@ -2,7 +2,7 @@
 
 # Projects
 
-GitHub's projects feature will be used to manage the 
+GitHub's projects feature will be used to manage iterations/sprints carried out by groups of Iris developers.
 
 # Milestones
 
