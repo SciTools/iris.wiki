@@ -5,6 +5,8 @@
 GitHub's projects feature will be used to manage iterations/sprints carried out by groups of Iris developers.
 Projects are for short-lived iterations (up to a maximum of around 4 weeks), not for ongoing feature classifications (instead, labels should be used classifying features).
 
+Issues should not be created for project board *tasks*. Issues are primarily for bug reports and feature requests. 
+
 
 # Milestones
 
