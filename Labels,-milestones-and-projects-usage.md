@@ -27,7 +27,7 @@ A set of managed "generic" labels will be used to describe common types of issue
 
 * ``Experience-needed: low`` | ``Experience-needed: high`` - likely level of **Iris** experience needed to complete
 * ``SemVer: major`` | ``SemVer: minor`` | ``SemVer: patch`` - the kind of release that would be needed
-* ``Status: Needs review`` | ``Status: Blocked`` | ``Status: Stalled`` | ``Status: Needs info`` | ``Status: Needs labelling`` |  ``Status: Out of scope`` | ``Status: Known issue``
+* ``Status: Needs review`` | ``Status: Blocked`` | ``Status: Decision needed`` | ``Status: Stalled`` | ``Status: Needs info`` | ``Status: Needs labelling`` |  ``Status: Out of scope`` | ``Status: Known issue``
 * ``Type: bug`` | ``Type: feature`` | ``Type: question`` | ``Type: documentation``
 
 ### Ephemeral labels
