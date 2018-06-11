@@ -18,11 +18,57 @@ Typically, cutting a release takes a number of days, and requires more than one 
 
 The assignee of the issue will be the release manager for this release.
 
-It is highly recommended to put a checklist of the items that the release will definitely need.
+It is highly recommended to include a checklist of the tasks that need to be done for the release.
 
 An example of an issue created for this purpose can be seen in https://github.com/SciTools/iris/issues/3038 (note: the issue was created before this guidance was created, so may not follow exactly what is documented here).
 
 
 ### Update the milestone
 
-During a release we should strive for _at most_ four open milestones.These milestones should represent the next major, minor and patch releases, as well as the release that is proposed. For example, if the proposed release is ``8.5.2``: the milestones should be ``9.0``, ``8.6``, ``8.5.3`` and ``8.5.2``.
+During a release we should strive for _at most_ four open milestones. These milestones should represent the next major, minor and patch releases, as well as the release that is proposed. For example, if the proposed release is ``8.5.2``: the milestones should be ``9.0.0``, ``8.6.0``, ``8.5.3`` and ``8.5.2``.
+
+### Bring together the "what's new"
+
+The "What's New" document is a place for users to be able to quickly get a summary of what changed. It is constructed before a release from the "contributions" folder in ``docs/iris/src/whats_new``, with a manual editorial process to ensure the document "flows". Details should be documented at [docs/iris/src/whatsnew](docs/iris/src/whatsnew).
+
+### Update the standard names table
+
+Iris has a list of standard names that track those of the cf conventions. We need to update our definitions periodically. Download the XML from http://cfconventions.org/documents.html and run ``python tools/generate_std_names.py etc/cf-standard-name-table.xml lib/iris/std_names.py``.
+
+### Merge (and close) existing release branches
+
+We need to ensure that old release branches have all of their commits on master. Do this with a ``git merge upstream/<the_release_branch>``. Once the release branch has served its purpose, we should close/delete the branch. Document the commit at which the branch was removed in the release issue.
+
+### Cut the release branch
+
+We have a release branch for major and minor release streams. For example ``2.x`` and ``2.1.x``.
+
+### Update the version string
+
+There is one place where we need to modify the version string in the Iris repository. [lib/iris/__init__.py](lib/iris/__init__.py).
+For a release the string should be ``{major}.{minor}.{patch}``.
+For development the string should be ``{major}.{minor}.{patch}dev0`` (where the ``{major}.{minor}.{patch}`` is the version of the _next_ release).
+
+### Tag using github
+
+The GitHub releases interface is as good as any to actually tag the release (now that the version string is correct). See other tags for how the message should look.
+
+Once the tag is made, update the version string back to an appropriate development version.
+
+### Push docs
+
+Build the docs against the new tag. Copy these into the appropriate folder of https://github.com/scitools/scitools.org.uk.
+As a separate PR on the scitools.org.uk repo, update the version switcher and the "latest" symlink (e.g. https://github.com/SciTools/scitools.org.uk/pull/204) 
+
+### Push to dissemination channels (pypi & conda-forge)
+
+* ``python setup.py sdist`` then ``twine upload dist/<the_dist_just_built>`` will build and push to pypi.
+* Modify the recipe in https://github.com/conda-forge/iris-feedstock. Sometimes this is automatic (e.g. https://github.com/conda-forge/iris-feedstock/pull/35)
+
+### Announce on mailinglist
+
+Announce it to the scitools-iris & scitools-iris-dev mailing list! e.g. https://groups.google.com/forum/#!topic/scitools-iris-dev/E-EpnBdHq9k
+
+### Close the release milestone
+
+Once all is done, make sure the appropriate milestone is closed after release.
