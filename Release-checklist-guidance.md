@@ -5,6 +5,8 @@ This wiki is an attempt to document those steps so that it becomes quicker and e
 
 Cutting a patch version is much less involved than a major / minor release, but some of the notes here should help to get a sense of some of the things that will need to happen.
 
+**Note:** It is entirely natural to want to squeeze everything that is ongoing into the next release. _Please, please, please_ try to avoid this, as it poses a very real risk of squeezing features that aren't quite ready, and seriously de-railing a release. Instead, try to treat a release as a continuation of normal development, and 
+
 
 ### Announcing the intention to cut a (major / minor) release
 
@@ -21,10 +23,6 @@ It is highly recommended to put a checklist of the items that the release will d
 An example of an issue created for this purpose can be seen in https://github.com/SciTools/iris/issues/3038 (note: the issue was created before this guidance was created, so may not follow exactly what is documented here).
 
 
+### Update the milestone
 
-
-
-
-Update the milestone
-
-Previous release tickets that document the checklist for specific releases can be found at  and https://github.com/SciTools/iris/issues/3038.
+At any one time we should _strive_ (read: it is the ideal, but not easy to do in practice) for just three open milestones. When announcing the intention to 
