@@ -5,7 +5,7 @@ This wiki is an attempt to document those steps so that it becomes quicker and e
 
 Cutting a patch version is much less involved than a major / minor release, but some of the notes here should help to get a sense of some of the things that will need to happen.
 
-**Note:** It is entirely natural to want to squeeze everything that is ongoing into the next release. _Please, please, please_ try to avoid this, as it poses a very real risk of squeezing features that aren't quite ready, and seriously de-railing a release. Instead, try to treat a release as a continuation of normal development, and 
+**Note:** It is entirely natural to want to squeeze everything that is ongoing into the next release. _Please, please, please_ try to avoid this, as it poses a very real risk of introducing features that aren't quite ready, and and of seriously de-railing a release schedule/timeline. Instead, try to treat a release as a continuation of normal development.
 
 
 ### Announcing the intention to cut a (major / minor) release
@@ -25,4 +25,4 @@ An example of an issue created for this purpose can be seen in https://github.co
 
 ### Update the milestone
 
-At any one time we should _strive_ (read: it is the ideal, but not easy to do in practice) for just three open milestones. When announcing the intention to 
+During a release we should strive for _at most_ four open milestones.These milestones should represent the next major, minor and patch releases, as well as the release that is proposed. For example, if the proposed release is ``8.5.2``: the milestones should be ``9.0``, ``8.6``, ``8.5.3`` and ``8.5.2``.
