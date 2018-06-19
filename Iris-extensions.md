@@ -12,7 +12,7 @@ This wiki page is a non-definitive list of these, grouped by classification:
 
 ## Algorithmic
 
-* [windspharm](http://ajdawson.github.io/windspharm/) - a package for performing computations on global wind fields in spherical geometry
+* **[windspharm](http://ajdawson.github.io/windspharm/)** - a package for performing computations on global wind fields in spherical geometry
 
 ## Tools developed for Iris
 
