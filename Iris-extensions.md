@@ -1,0 +1,23 @@
+A number of tools have been developed that build upon Iris' functionality.
+This wiki page is a non-definitive list of these, grouped by classification:
+
+## File format extensions
+
+* **[iris-grib](https://github.com/SciTools/iris-grib)** - Enables ``iris.load`` to interpret GRIB files
+
+## Data retrieval
+
+* [iris-sample-data](https://github.com/SciTools/iris-sample-data) - a collection of data used by Iris' docs
+* [IRData](http://brohan.org/IRData/) - tools for accessing reanalysis data
+
+## Algorithmic
+
+* [windspharm](http://ajdawson.github.io/windspharm/) - a package for performing computations on global wind fields in spherical geometry
+
+## Tools developed for Iris
+
+A number of tools have been developed in order to improve the overall experience of Iris. These are mostly (optional) dependencies of Iris, rather than extensions of Iris themselves:
+
+* **[cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support 
+* **[cf-units](https://github.com/SciTools/cf-units)** - Units of measure as required by the Climate and Forecast (CF) metadata conventions
+* **[nc-time-axis](https://github.com/SciTools/nc-time-axis)** - non-gregorian datetimes in matplotlib based on the cftime package
