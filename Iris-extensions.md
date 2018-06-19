@@ -1,4 +1,4 @@
-A number of tools have been developed that build upon Iris' functionality.
+A number of open-source tools have been developed that build upon Iris' functionality.
 This wiki page is a non-definitive list of these, grouped by classification:
 
 ## File format extensions
@@ -7,8 +7,8 @@ This wiki page is a non-definitive list of these, grouped by classification:
 
 ## Data retrieval
 
-* [iris-sample-data](https://github.com/SciTools/iris-sample-data) - a collection of data used by Iris' docs
-* [IRData](http://brohan.org/IRData/) - tools for accessing reanalysis data
+* **[iris-sample-data](https://github.com/SciTools/iris-sample-data)** - a collection of data used by Iris' docs
+* **[IRData](http://brohan.org/IRData/)** - tools for accessing reanalysis data
 
 ## Algorithmic
 
