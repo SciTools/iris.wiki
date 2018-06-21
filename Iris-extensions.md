@@ -24,3 +24,11 @@ A number of tools have been developed in order to improve the overall experience
 * **[cartopy](https://github.com/SciTools/cartopy)** - a cartographic python library with matplotlib support 
 * **[cf-units](https://github.com/SciTools/cf-units)** - Units of measure as required by the Climate and Forecast (CF) metadata conventions
 * **[nc-time-axis](https://github.com/SciTools/nc-time-axis)** - non-gregorian datetimes in matplotlib based on the cftime package
+
+
+## Proprietary  extensions
+
+Whilst these extensions aren't open source, they are useful to know about - many of them are only proprietary because there hasn't been sufficient demand to release them under an open license.
+
+* **ASCEND** - Met Office - **ascend.shape**: Seamless interaction between Iris cube and Shapely geometric objects.
+
