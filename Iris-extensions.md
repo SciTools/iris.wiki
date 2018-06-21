@@ -1,5 +1,8 @@
 A number of open-source tools have been developed that build upon Iris' functionality.
-This wiki page is a non-definitive list of these, grouped by classification:
+This wiki page is a non-definitive list of these, grouped by classification.
+
+If a tool you know of isn't documented here, please open an issue to have it added. Please include the name, URL and ~10-20 word description.
+
 
 ## File format extensions
 
@@ -11,7 +14,7 @@ This wiki page is a non-definitive list of these, grouped by classification:
 * **[IRData](http://brohan.org/IRData/)** - tools for accessing reanalysis data
 
 ## Algorithmic
-
+* **[eofs](http://ajdawson.github.io/eofs/)** - EOF analysis of spatial-temporal data
 * **[windspharm](http://ajdawson.github.io/windspharm/)** - a package for performing computations on global wind fields in spherical geometry
 
 ## Tools developed for Iris
