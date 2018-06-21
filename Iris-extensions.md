@@ -28,7 +28,7 @@ A number of tools have been developed in order to improve the overall experience
 
 ## Proprietary  extensions
 
-Whilst these extensions aren't open source, they are useful to know about - many of them are only proprietary because there hasn't been sufficient demand to release them under an open license.
+Whilst these extensions aren't open source, they are useful to know about - many of them are only proprietary because there hasn't been sufficient demand to release them under an open license. The Iris mailing list is the place to discuss these. Adding new packages to this list requires a post on the Iris mailing list giving a brief abstract/description of the package, as well as a quick rationale for the proprietary license (even if it is "didn't think about it").
 
 * **ASCEND** - Met Office - **ascend.shape**: Seamless interaction between Iris cube and Shapely geometric objects.
 
