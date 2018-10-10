@@ -5,7 +5,7 @@ This wiki is an attempt to document those steps so that it becomes quicker and e
 
 Cutting a patch version is much less involved than a major / minor release, but some of the notes here should help to get a sense of some of the things that will need to happen.
 
-**Note:** It is entirely natural to want to squeeze everything that is ongoing into the next release. _Please, please, please_ try to avoid this, as it poses a very real risk of introducing features that aren't quite ready, and and of seriously de-railing a release schedule/timeline. Instead, try to treat a release as a continuation of normal development.
+**Note:** It is entirely natural to want to squeeze everything that is ongoing into the next release. _Please, please, please_ try to avoid this, as it poses a very real risk of introducing features that aren't quite ready, and of seriously de-railing a release schedule/timeline. Instead, try to treat a release as a continuation of normal development.
 
 
 ### Announcing the intention to cut a (major / minor) release
