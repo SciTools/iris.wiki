@@ -55,7 +55,7 @@ For development the string should be ``{major}.{minor}.{patch}dev0`` (where the 
 
 ### Tag using github
 
-The GitHub releases interface is as good as any to actually tag the release (now that the version string is correct). See other tags for how the message should look.
+The GitHub releases interface is as good as any to actually tag the release (now that the version string is correct). See other tags for how the message should look. The target for the release can be `master`, or you can point it to the merge commit of the version string update PR. If this PR was the most recently merged, the two are the same!
 
 Once the tag is made, update the version string back to an appropriate development version.
 
