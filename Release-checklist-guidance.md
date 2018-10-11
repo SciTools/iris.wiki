@@ -29,7 +29,9 @@ During a release we should strive for _at most_ four open milestones. These mile
 
 ### Bring together the "what's new"
 
-The "What's New" document is a place for users to be able to quickly get a summary of what changed. It is constructed before a release from the "contributions" folder in ``docs/iris/src/whats_new``, with a manual editorial process to ensure the document "flows". Details should be documented at [docs/iris/src/whatsnew](docs/iris/src/whatsnew).
+The "What's New" document is a place for users to be able to quickly get a summary of what changed. It is constructed before a release from the "contributions" folder in ``docs/iris/src/whats_new``, with a manual editorial process to ensure the document "flows". Details should be documented at [docs/iris/src/whatsnew](https://github.com/SciTools/iris/tree/master/docs/iris/src/whatsnew).
+
+The latest docs builds from all branches on the main Github repo are published under "https://scitools-docs.github.io/iris/<branchname>", e.g. https://scitools-docs.github.io/iris/master/
 
 ### Update the standard names table
 
