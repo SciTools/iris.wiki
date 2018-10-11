@@ -39,7 +39,7 @@ Iris has a list of standard names that track those of the cf conventions. We nee
 
 We need to ensure that old release branches have all of their commits on master. First identify branches that can just be closed by going to the `Branches` tab on GitHub and closing any unused branches with no commits after merge into master (the little vertical line in the graphic).
 
-Any branches still in use (including patch releases ending with an x, which can be reused) must be merged into master.  Do this by checking out upstream/master then doing a ``git merge upstream/<the_release_branch>``. Once the release branch has served its purpose, we should close/delete the branch. Document the commit at which the branch was removed in the release issue.
+Any branches still in use (including patch releases ending with an x, which can be reused) must be merged into master.  Do this by clicking 'New Pull Request' next to the branch that needs merging, then get it merged into master. Once the release branch has served its purpose, we should close/delete the branch. Document the commit at which the branch was removed in the release issue.
 
 ### Cut the release branch
 
