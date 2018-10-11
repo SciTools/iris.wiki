@@ -61,7 +61,7 @@ Once the tag is made, update the version string back to an appropriate developme
 
 ### Push docs
 
-Build the docs against the new tag. Copy these into the appropriate folder of https://github.com/scitools/scitools.org.uk.
+Build the docs against the new tag. Copy the contents of the resultant build/html folder into a new version folder of https://github.com/scitools/scitools.org.uk.
 As a separate PR on the scitools.org.uk repo, update the version switcher and the "latest" symlink (e.g. https://github.com/SciTools/scitools.org.uk/pull/204) 
 
 ### Push to dissemination channels (pypi & conda-forge)
