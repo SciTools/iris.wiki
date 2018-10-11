@@ -47,7 +47,7 @@ We have a release branch for major and minor release streams. For example ``2.x`
 
 ### Update the version string
 
-There is one place where we need to modify the version string in the Iris repository. [lib/iris/__init__.py](lib/iris/__init__.py).
+There is one place where we need to modify the version string in the Iris repository; in [`lib/iris/__init__.py`](lib/iris/__init__.py).
 For a release the string should be ``{major}.{minor}.{patch}``.
 For development the string should be ``{major}.{minor}.{patch}dev0`` (where the ``{major}.{minor}.{patch}`` is the version of the _next_ release).
 
