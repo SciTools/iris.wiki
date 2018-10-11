@@ -35,7 +35,7 @@ The latest docs builds from all branches on the main Github repo are published u
 
 ### Update the standard names table
 
-Iris has a list of standard names that track those of the cf conventions. We need to update our definitions periodically. Download the XML from http://cfconventions.org/documents.html and .
+Iris has a list of standard names that track those of the cf conventions. We need to update our definitions periodically. Download the XML from http://cfconventions.org/documents.html and put it as an update to the "/etc/cf-standard-name-table.xml" file :  Make a PR + get it merged.
 
 ### Merge (and close) existing release branches
 
