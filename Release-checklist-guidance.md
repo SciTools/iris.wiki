@@ -35,7 +35,7 @@ The latest docs builds from all branches on the main Github repo are published u
 
 ### Update the standard names table
 
-Iris has a list of standard names that track those of the cf conventions. We need to update our definitions periodically. Download the XML from http://cfconventions.org/documents.html and run ``python tools/generate_std_names.py etc/cf-standard-name-table.xml lib/iris/std_names.py``.
+Iris has a list of standard names that track those of the cf conventions. We need to update our definitions periodically. Download the XML from http://cfconventions.org/documents.html and .
 
 ### Merge (and close) existing release branches
 
