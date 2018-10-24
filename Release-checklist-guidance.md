@@ -76,3 +76,12 @@ Announce it to the scitools-iris & scitools-iris-dev mailing list! e.g. https://
 ### Close the release milestone
 
 Once all is done, make sure the appropriate milestone is closed after release.
+
+### Create the maintenance branch
+
+Make sure there's a branch for maintenance of the release, and so that bugfixes can be made and released. This should be called `v<major>.<minor>.x`. So, for example, if you had just released Iris v2.1.0, there should be a maintenance branch for that release called `v2.1.x`, from which bugfix releases could be cut as required. The first one of these would be v2.1.1, and so on.
+
+To make the maintenance branch:
+
+* Once the release has been made, create a new Iris branch based on `master`. This can be done on GitHub using the "Branch" button: ensure the master branch is selected, then type in the new branch name (such as `v2.1.x`) and hit Enter.
+* Create a new branch against the new maintenance branch and update the version string again. For example, for the v2.1.x branch, the version string should be first updated to `v2.1.1dev0`. Submit this as a PR against the new maintenance branch. 
